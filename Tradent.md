@@ -12,10 +12,10 @@ There will be a five star rating system. At one star, the user has an unfavorabl
 
 **What kind of data needs to be collected by the application and what kind of user input would be required?**
 
-Product pictures
-Textual information: User info, item description, item price, messaging system
-Google maps to set the meeting destination
-Rating users 
+* Product pictures
+* Textual information: User info, item description, item price, messaging system
+* Google maps to set the meeting destination
+* Rating users 
 
 ## Platforms
 **What kinds of devices/platforms would you target?** 
