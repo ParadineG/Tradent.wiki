@@ -1,4 +1,6 @@
 # Tradent
+By Esin, Roman, Luis and Saba
+
 ## Short Summary of idea
 
 Tradent is an application built primarily for university students to sell, trade, and/or give away items they no longer need. This includes, but is not limited to household items, books, and clothes. Users can either choose to barter or sell/purchase. The idea of this application came from the need for international students to get rid of the items they don’t need anymore, and for newcomers to gain them in a reasonable deal.
